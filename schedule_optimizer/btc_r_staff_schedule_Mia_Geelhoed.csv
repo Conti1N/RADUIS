@@ -1,0 +1,6 @@
+Date,Day,Time,Client,Type,Hours,Billable,Location
+2025-11-03,MON,03:00 PM - 06:00 PM,Hisham Abdullahi,1v1,3.00,✓,Hoover
+2025-11-04,TUE,03:00 PM - 04:00 PM,Admin,Group Therapy,1.00,✓,BTC-R
+2025-11-06,THU,03:00 PM - 04:00 PM,Admin,Group Therapy,1.00,✓,BTC-R
+2025-11-07,FRI,03:00 PM - 05:00 PM,Ifrah Mohamed,O&D,2.00,✓,RMSA
+TOTAL,,,,,7.00,7.00 (100.0%),

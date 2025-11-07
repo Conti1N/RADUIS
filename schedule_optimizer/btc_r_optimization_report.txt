@@ -1,0 +1,118 @@
+==========================================================================================
+BTC-R SCHEDULE OPTIMIZATION REPORT
+Week of November 03, 2025
+==========================================================================================
+
+OVERALL OPTIMIZATION SCORE: 65.7/100
+Status: ⚠ NEEDS IMPROVEMENT
+
+OPTIMIZATION METRICS
+------------------------------------------------------------------------------------------
+
+1. Case Manager Workload Balance
+  Score: 100.0/100 | Status: Balanced
+  → Good distribution
+
+2. Staff Utilization Balance
+  Score: 0.0/100 | Status: N/A
+  → Add 24 staff to more client sessions
+
+3. Billable Hours Ratio
+  Score: 100.0/100 | Status: Excellent
+  → Billable ratio optimal
+
+4. Geographic Clustering Efficiency
+  Score: 100.0/100 | Status: Excellent
+  → Geographic clustering optimal
+
+5. Break Coverage Quality
+  Score: 0.0/100 | Status: Insufficient
+  → Add 14 break coverage sessions
+
+6. Family Training Scheduling
+  Score: 100.0/100 | Status: Excellent
+  → Family training well scheduled
+
+7. ITP Strategic Usage
+  Score: 60.0/100 | Status: Review Needed
+  → Adjust ITP allocation based on client service demand
+
+==========================================================================================
+
+KEY IMPROVEMENTS FROM ORIGINAL SCHEDULE
+------------------------------------------------------------------------------------------
+✓ CM Workload Distribution: Balanced
+  - Maryan Abdi: 5 sessions
+  - Nora Ahmed CM: 5 sessions
+  - Job Esekhade: 5 sessions
+  - Prudence Nyamayaro: 5 sessions
+
+✓ Staff Utilization Balance:
+  - Well-utilized: 0 staff
+  - Under-utilized: 24 staff
+    Maryan Abdi, Nora Ahmed CM, Job Esekhade, Prudence Nyamayaro, Dr. BCBA Supervisor, Mia Geelhoed, Andrew Browns, Abdirahim Adow, Abdirahman Abdi, Abdirahman Mohamed, Adam Sheikh, Aisha Aden, Amina Araye, Ayan Bedri, Hana Adane, Ismail Nur, Mahmoud Weli, Maria Ndawula, Mohamed Al Jaali, Mohamed Mohamed, Sabriin Kamal, Sabrin Ali, Safia Abu, Sulekha Mohamed
+
+✓ Billable Hours: 96.1% (Target: 75.0%)
+
+==========================================================================================
+
+================================================================================
+BTC-R WEEKLY SCHEDULE SUMMARY
+Week of November 03, 2025
+================================================================================
+
+OVERALL STATISTICS
+--------------------------------------------------------------------------------
+Total Sessions: 53
+Total Hours: 102.00
+Billable Hours: 98.00 (96.1%)
+
+STAFF UTILIZATION
+--------------------------------------------------------------------------------
+Staff Name                Hours      Billable        Utilization     Status         
+--------------------------------------------------------------------------------
+Abdirahim Adow  12.5%          ⚠ Under        
+Abdirahman Abdi 12.5%          ⚠ Under        
+Abdirahman Moha 12.5%          ⚠ Under        
+Adam Sheikh     12.5%          ⚠ Under        
+Aisha Aden      12.5%          ⚠ Under        
+Amina Araye     12.5%          ⚠ Under        
+Andrew Browns   12.5%          ⚠ Under        
+Ayan Bedri      12.5%          ⚠ Under        
+Dr. BCBA Superv 57.5%          ⚠ Under        
+Hana Adane      0.0%           ⚠ Under        
+Ismail Nur      0.0%           ⚠ Under        
+Job Esekhade    20.0%          ⚠ Under        
+Mahmoud Weli    0.0%           ⚠ Under        
+Maria Ndawula   0.0%           ⚠ Under        
+Maryan Abdi     20.0%          ⚠ Under        
+Mia Geelhoed    17.5%          ⚠ Under        
+Mohamed Al Jaal 0.0%           ⚠ Under        
+Mohamed Mohamed 0.0%           ⚠ Under        
+Nora Ahmed CM   20.0%          ⚠ Under        
+Prudence Nyamay 20.0%          ⚠ Under        
+Sabriin Kamal   0.0%           ⚠ Under        
+Sabrin Ali      0.0%           ⚠ Under        
+Safia Abu       0.0%           ⚠ Under        
+Sulekha Mohamed 0.0%           ⚠ Under        
+
+CLIENT SERVICES
+--------------------------------------------------------------------------------
+Client Name               Hours      Authorized   Utilization    
+--------------------------------------------------------------------------------
+Amen Adane                7.00       12.00        58.3%
+Andrew Monari             6.00       12.00        50.0%
+Dylan Oseko               6.00       12.00        50.0%
+Ezaz Asbu                 6.00       12.00        50.0%
+Hisham Abdullahi          7.00       12.00        58.3%
+Ifrah Mohamed             6.00       12.00        50.0%
+Istahil Ali               6.00       12.00        50.0%
+Kareem Ahmed              6.00       12.00        50.0%
+Kaysan Elmi               7.00       12.00        58.3%
+Kiduse Zerefa             6.00       12.00        50.0%
+Muhammad Ahmed            5.00       12.00        41.7%
+Nassib Beyle              5.00       12.00        41.7%
+Omar Al-Huniti            6.00       12.00        50.0%
+Omar Arshan               5.00       12.00        41.7%
+
+================================================================================

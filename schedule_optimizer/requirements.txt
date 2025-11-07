@@ -1,0 +1,47 @@
+# BTC-R Schedule Optimization System
+# Python 3.8+
+
+# Core dependencies (built-in, no installation needed)
+# - dataclasses (Python 3.7+)
+# - datetime
+# - csv
+# - collections
+# - enum
+# - typing
+# - uuid
+
+# Optional dependencies for enhanced functionality
+
+# Excel export support
+openpyxl>=3.0.0
+
+# Alternative Excel support
+# xlsxwriter>=3.0.0
+
+# Data analysis (if extending with pandas)
+# pandas>=1.5.0
+
+# Visualization (if adding schedule charts)
+# matplotlib>=3.5.0
+# seaborn>=0.12.0
+
+# Web interface (if building dashboard)
+# flask>=2.3.0
+# streamlit>=1.24.0
+
+# Database integration (if persisting schedules)
+# sqlalchemy>=2.0.0
+# psycopg2-binary>=2.9.0  # PostgreSQL
+
+# API development
+# fastapi>=0.100.0
+# uvicorn>=0.23.0
+
+# Testing
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+
+# Code quality
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.4.0

@@ -1,0 +1,7 @@
+Date,Day,Time,Client,Type,Hours,Billable,Location
+2025-11-03,MON,03:00 PM - 06:00 PM,Andrew Monari,1v1,3.00,✓,Byron Intermediate
+2025-11-04,TUE,05:00 PM - 06:00 PM,Hisham Abdullahi,F.T,1.00,✓,BTC-R or Virtual
+2025-11-05,WED,10:00 AM - 11:00 AM,Kaysan Elmi,CCC,1.00,✗,Hoover
+2025-11-06,THU,05:00 PM - 06:00 PM,Ifrah Mohamed,F.T,1.00,✓,BTC-R or Virtual
+2025-11-07,FRI,03:00 PM - 05:00 PM,Dylan Oseko,O&D,2.00,✓,Overland
+TOTAL,,,,,8.00,7.00 (87.5%),
